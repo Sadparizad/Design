@@ -46,9 +46,8 @@ Git carries these files to and from GitHub.
 |---|---|
 | `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md`. It also reads the personas, journey map, module feature list and `design.md` |
 | `links-from-figma` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
-| `complete-design-in-figma` | The designer drew the key screens of a journey in Figma, and every other screen and state must be designed from the spec |
+| `complete-design-in-figma` | The rest of a journey must be designed in Figma from the spec, starting from the designer's own screens |
 | `update-design-md` | A new version of the front end is pushed, and `product/design.md` may need to follow the UI |
-| `design-qa` | A prototype is ready and must be checked against Figma, `design.md` and the spec |
 
 ## Working with the AI agent
 

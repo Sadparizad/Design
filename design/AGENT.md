@@ -59,7 +59,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 2. Run the skill `complete-design-in-figma`. It needs a `/design/` link to the designer's section.
 3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
 4. Reply with the issues, one bullet each, as the skill says.
-5. Next: decide each issue, then say "run design QA" or hand off.
+5. Next: decide each issue, then hand off.
 
 ### "Build the prototype"
 
@@ -71,22 +71,14 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 6. Update: the feature `README.md`. Set `status: In progress`.
 7. **Ask first:** if the prototype folder already has files, before you replace them.
 8. Reply with the screens you built and the frames you did not cover.
-9. Next: say "run design QA".
-
-### "Check the prototype" or "run QA"
-
-1. Read `spec.md`, `product/design.md`, the "Handoff frames" in the feature `README.md` (and open them), and the prototype.
-2. Run the skill `design-qa`.
-3. Reply in chat only, grouped by Figma, `design.md` and spec. Do not change the prototype.
-4. Update: if nothing is wrong, set `status: In review` in the feature `README.md`.
-5. Next: say "fix them", or send it for review.
+9. Next: review the prototype with the designer.
 
 ### "Change a text"
 
 1. Read `strings.json` and `spec.md`.
 2. Update: `strings.json` and "Strings used" in `spec.md`. Keys look like `feature.area.name`.
 3. If a prototype exists, update the text there too.
-4. Next: run QA again if the prototype changed.
+4. Next: review the prototype again if it changed.
 
 ### "I pushed the front end" or "update design.md"
 
