@@ -20,7 +20,7 @@ The Hub does not talk to GitHub. It changes the files on your computer, and Git 
 | Folder | What is in it |
 |---|---|
 | `product/` | Product facts, personas, design language, design system links |
-| `features/` | One folder per feature: spec, strings, variants, handoff |
+| `features/` | One folder per feature: spec, strings, design |
 | `skills/` | Instructions the agent follows for a repeatable job |
 | `shell/` | The prototype shell |
 | `hub/` | The Design Hub app itself |
@@ -28,10 +28,10 @@ The Hub does not talk to GitHub. It changes the files on your computer, and Git 
 ## How a feature moves
 
 1. **PRD to spec.** Run the `spec-from-prd` skill. It writes the feature's `spec.md`.
-2. **Variants and Figma.** Add the design options in `variants.json` and `variants/`, and the Figma links in `design/figma.md`. Run the `links-from-figma` skill on the handoff link to list every frame with a title.
+2. **Figma.** Add the Figma links in `design/figma.md`. Run the `links-from-figma` skill on the handoff link to list every frame with a title.
 3. **Prototype.** Build the prototype and keep the strings in `strings.json`.
 4. **Check.** Run the `design-qa` skill. It compares the prototype with Figma, `product/design.md` and the spec, and reports what does not match.
-5. **Handoff.** Write what changed in `handoff/changelog.md`, then set `status` to `Shipped` and fill in `shipped` in the feature's `README.md`.
+5. **Handoff.** Set `status` to `Shipped` and fill in `shipped` in the feature's `README.md`.
 
 ## Starting a new feature
 
@@ -54,9 +54,9 @@ The Hub does not talk to GitHub. It changes the files on your computer, and Git 
 The agent starts from `AGENT.md`. Before it designs or writes anything, it reads:
 
 - `product/`: the PRD, personas, journey map, `design.md` and the design system links.
-- The feature's `spec.md`, `strings.json` and variants.
+- The feature's `spec.md` and `strings.json`.
 
-When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run design-qa on wallet-top-up".
+When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run design-qa on <feature-name>".
 
 ## Published Hub
 

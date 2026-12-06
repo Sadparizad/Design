@@ -59,13 +59,13 @@ test("readDocument: refuses paths outside design/", async () => {
   await assert.rejects(() => data.readDocument("/etc/passwd"), { name: "PathError" });
 });
 
-test("readFeature('_template'): spec present, JSON files empty, no variants", async () => {
+test("readFeature('_template'): spec present, strings empty, no variants", async () => {
   const f = await data.readFeature("_template");
   assert.equal(f.exists, true);
   assert.equal(f.spec.exists, true);
   assert.match(f.spec.text, /^## Decisions$/m);
   assert.deepEqual(f.strings, { exists: true, data: {}, error: null });
-  assert.deepEqual(f.variants, { exists: true, data: {}, error: null });
+  assert.deepEqual(f.variants, { exists: false, data: {}, error: null });
   assert.deepEqual(f.variantFiles, []);
 });
 

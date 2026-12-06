@@ -12,8 +12,6 @@ shipped:
 - The Hub reads only the five fields above. Write any notes below this line.
 - status: In progress, In review or Shipped. Any other value is shown as written, with no colour.
 - started and shipped: dates as YYYY-MM-DD. Leave shipped empty until the feature ships; the list shows "Open".
-- variants.json: one entry per variant, as "id": "Label". Example: { "A": "Table", "B": "Cards" }.
-  The Prototype tab shows them in file order, as "A - Table".
 -->
 
 <Two or three sentences: what problem this feature solves, and for whom.>
@@ -38,6 +36,4 @@ shipped:
 
 - `spec.md`: what the feature does and how it behaves
 - `strings.json`: every text the user sees
-- `variants.json` and `variants/`: the design options
 - `design/`: Figma links, references and prototype
-- `handoff/changelog.md`: what changed, version by version
