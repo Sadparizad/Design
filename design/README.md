@@ -2,6 +2,20 @@
 
 This folder holds the design work for the product: feature specs, the rules the AI agent follows, the design system links and the skills.
 
+## Quick access
+
+| File | What it is |
+|---|---|
+| [`AGENT.md`](AGENT.md) | The guide the AI agent starts from, with its rules and jobs |
+| [`product/product-prd.md`](product/product-prd.md) | Product facts: languages, platforms, owners |
+| [`product/persona.md`](product/persona.md) | The users |
+| [`product/user-journey.md`](product/user-journey.md) | The user journey map |
+| [`product/design.md`](product/design.md) | Design language and tokens |
+| [`product/design-system/figma.md`](product/design-system/figma.md) | Links to the design system Figma files |
+| [`features/_template/spec.md`](features/_template/spec.md) | The template for a feature spec |
+| [`features/_template/strings.json`](features/_template/strings.json) | The template for a feature's texts |
+| [`skills/`](skills/) | One folder for each skill the agent follows |
+
 ## Staying in sync with GitHub
 
 Git carries these files to and from GitHub.
@@ -20,19 +34,11 @@ Git carries these files to and from GitHub.
 ## How a feature moves
 
 1. **PRD to spec.** Run the `spec-from-prd` skill. It writes the feature's `spec.md` and `strings.json`.
-2. **Key screens.** The designer draws the key screens of the journey in Figma and adds the Figma links to the "Links" section of the feature's `README.md`. Run the `links-from-figma` skill on the handoff link if you want every frame listed with a title.
-3. **Complete the design.** Run the `complete-design-in-figma` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
-4. **Handoff.** The designer reviews the finished design, shares it with the developers, and sets `status` in the feature's `README.md`.
+2. **Complete the design.** Run the `complete-design-in-figma` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
+3. **Review.** The designer reviews the finished design in Figma.
+4. **Handoff.** The designer runs the `links-from-figma` skill on the one Figma link. The agent pulls out the link of every frame, with a title, and puts them in the feature's `README.md`. The designer shares the feature with the developers and sets `status` in the same file.
 5. **Implement.** The front end is built from the design and pushed to the repo.
 6. **Update `design.md`.** When a new version of the front end is pushed, run the `update-design-md` skill. It updates `product/design.md` if the UI changes call for it.
-
-Optional, before handoff: run the `design-qa` skill to check a prototype against Figma, `product/design.md` and the spec.
-
-## Starting a new feature
-
-1. Copy `features/_template` to `features/<feature-name>`. Use lowercase words joined with hyphens.
-2. Fill in the fields at the top of the new `README.md`: `status`, `owner`, `preview`, `started` and `shipped`.
-3. Leave `shipped` empty until the feature ships. The list shows it as "Open".
 
 ## Skills
 
@@ -52,5 +58,3 @@ The agent starts from `AGENT.md`. Before it designs or writes anything, it reads
 - The feature's `spec.md` and `strings.json`.
 
 When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run complete-design-in-figma on <feature-name>".
-
-When you correct the agent's output, it asks whether to record the correction as a rule, and adds it to `AGENT.md` or `product/design.md` if you say yes.
