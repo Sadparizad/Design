@@ -14,7 +14,7 @@ Git carries these files to and from GitHub.
 | Folder | What is in it |
 |---|---|
 | `product/` | Product facts, personas, design language, design system links |
-| `features/` | One folder per feature: spec, strings, design |
+| `features/` | One folder per feature: README (status and links), spec, strings |
 | `skills/` | Instructions the agent follows for a repeatable job |
 
 ## How a feature moves
