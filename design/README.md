@@ -14,7 +14,6 @@ This folder holds the design work for the product: feature specs, the rules the 
 | [`product/design-system/figma.md`](product/design-system/figma.md) | Links to the design system Figma files |
 | [`features/_template/spec.md`](features/_template/spec.md) | The template for a feature spec |
 | [`features/_template/strings.json`](features/_template/strings.json) | The template for a feature's texts |
-| [`features/_template/README.md`](features/_template/README.md) | The template for a feature's status and links |
 | [`skills/`](skills/) | One folder for each skill the agent follows |
 
 ## Staying in sync with GitHub
