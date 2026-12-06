@@ -22,7 +22,7 @@ Read these files before you write anything. Read each one once. If a file is emp
 | `design/features/_template/spec.md` | The template. It is the only structure to follow, exactly, when you create a new spec file. |
 | `design/product/product-prd.md` | Language, direction (LTR or RTL), platforms, formats (digits, calendar, currency), owners. |
 | `design/product/persona.md` | Who we design for: their goals, pain points, device and context. Every user story must serve a real persona. |
-| `design/product/user-journey-map.md` | Where this feature sits in the user's journey: what comes before and after, entry and exit points, and the moments that go wrong. |
+| `design/product/user-journey.md` | Where this feature sits in the user's journey: what comes before and after, entry and exit points, and the moments that go wrong. |
 | The module feature list | What the other features of this module do, so the spec shows what this feature depends on and what it must not repeat. Take it from the designer; ask once if it is missing. |
 | `design/product/design.md` | The design language and patterns, so the States and Strings use the product's own patterns for empty, error, loading and long text. Read it for patterns, not for colours. |
 | `design/features/*/spec.md` (other features, not `_template`) | So the stories, states and string keys do not repeat or clash with other features. |

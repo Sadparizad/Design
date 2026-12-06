@@ -18,7 +18,7 @@ Finish the design of one journey in Figma. The designer has drawn a few key scre
 
 - A Figma link to the designer's section for the journey.
 - The journey's spec: `design/features/<journey>/spec.md` and `strings.json` (stories, acceptance checks, States table, strings).
-- The PRD set for rules and edge cases: `design/product/product-prd.md`, `design/product/user-journey-map.md`, and a module feature list if there is one.
+- The PRD set for rules and edge cases: `design/product/product-prd.md`, `design/product/user-journey.md`, and a module feature list if there is one.
 - The look of the product: `design/product/design.md` and the design system links in `design/product/design-system/figma.md`.
 
 Load the `figma:figma-use` skill before any `use_figma` call.
