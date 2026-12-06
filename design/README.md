@@ -2,6 +2,7 @@
 
 This folder holds the design work for the product: feature specs, the rules the AI agent follows, the design system links and the skills.
 
+
 ## Quick access
 
 | File | What it is |
@@ -16,12 +17,14 @@ This folder holds the design work for the product: feature specs, the rules the 
 | [`strings.json template`](features/_template/strings.json) | The template for a feature's texts |
 | [`skills/`](skills/) | One folder for each skill the agent follows |
 
+
 ## Staying in sync with GitHub
 
 Git carries these files to and from GitHub.
 
 - Before you start working, pull the latest changes.
 - After you change files, push your changes.
+
 
 ## What lives where
 
@@ -30,6 +33,7 @@ Git carries these files to and from GitHub.
 | `product/` | Product facts, personas, design language, design system links |
 | `features/` | One folder per feature: README (status and links), spec, strings |
 | `skills/` | Instructions the agent follows for a repeatable job |
+
 
 ## How a feature moves
 
@@ -40,6 +44,7 @@ Git carries these files to and from GitHub.
 5. **Implement.** The front end is built from the design and pushed to the repo.
 6. **Update `design.md`.** When a new version of the front end is pushed, run the `update-design-md` skill. It updates `product/design.md` if the UI changes call for it.
 
+
 ## Skills
 
 | Skill | Use it when |
@@ -48,6 +53,7 @@ Git carries these files to and from GitHub.
 | `complete-figma-from-spec` | The rest of a journey must be designed in Figma from the spec, starting from the designer's own screens |
 | `handoff-figma-to-repo` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
 | `update-design-md` | A new version of the front end is pushed, and `product/design.md` may need to follow the UI |
+
 
 ## Working with the AI agent
 
