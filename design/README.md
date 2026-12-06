@@ -44,5 +44,3 @@ The agent starts from `AGENT.md`. Before it designs or writes anything, it reads
 - The feature's `spec.md` and `strings.json`.
 
 When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run complete-design-in-figma on <feature-name>".
-
-When you correct the agent's output, it asks whether to record the correction as a rule, and adds it to `AGENT.md` or `product/design.md` if you say yes.
