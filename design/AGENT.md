@@ -9,7 +9,8 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 3. Do the job yourself. Ask first only where the job says **Ask first**.
 4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer.
 5. Do not commit or push unless the designer asks.
-6. End every reply in this form:
+6. When the designer corrects your output, ask once: "Should I record this as a rule?" If yes, add it as one short line to `AGENT.md` (how you work) or `product/design.md` (how the product looks), whichever fits. If no, do nothing more.
+7. End every reply in this form:
    - **Done:** what you did, in one or two lines.
    - **Next:** what the designer should do now, or what you can do next. Always give one clear next step.
 
@@ -43,14 +44,22 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
 2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
-3. Update: the "Handoff frames" list in `features/<name>/README.md`.
+3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
-5. Next: say "build the prototype".
+5. Next: say "complete this design in Figma", or "build the prototype".
 
 ### "Here is the design system or user flow link"
 
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
-2. Next: say "update design.md" if you want it checked against the new design.
+2. Next: share the feature's Figma link, or say which job comes next.
+
+### "Complete this design in Figma"
+
+1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
+2. Run the skill `complete-design-in-figma`. It needs a `/design/` link to the designer's section.
+3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
+4. Reply with the issues, one bullet each, as the skill says.
+5. Next: decide each issue, then say "run design QA" or hand off.
 
 ### "Build the prototype"
 
@@ -79,19 +88,19 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 3. If a prototype exists, update the text there too.
 4. Next: run QA again if the prototype changed.
 
+### "I pushed the front end" or "update design.md"
+
+1. Read `product/design.md` and the skill `update-design-md`.
+2. Run the skill `update-design-md`. It looks only at the UI code that changed since `design.md` was last changed.
+3. Update: `product/design.md`, directly. If the changes are serious or many, show the list first and wait for a yes.
+4. Reply with each change and the code file it came from, and what you found but did not change. Or say "design.md is still correct".
+5. Next: commit `design.md` together with the front-end push.
+
 ### "It shipped" or "hand off"
 
 1. Read the feature `README.md`.
 2. **Ask first:** before you set `status: Shipped` and fill `shipped` in the feature `README.md`.
 3. Next: push the changes to GitHub.
-
-### "Update design.md"
-
-1. Read `product/design.md` and review the interface of the last task you implemented.
-2. Run `update-design-md`.
-3. Reply with the list of differences. Do not edit `design.md`.
-4. **Ask first:** which side is right, before any edit.
-5. Next: confirm the changes, then I update `design.md`.
 
 ### Anything else
 
@@ -101,6 +110,6 @@ Ask one short question to find out which job it is. Do not guess.
 
 - Replacing a file that has hand-written content.
 - Deleting or renaming a story or a file.
-- Editing `product/` files (adding a Figma link line to `product/design-system/figma.md` is fine without asking).
+- Editing `product/` files. Two exceptions need no asking: adding a Figma link line to `product/design-system/figma.md`, and the `update-design-md` job on `product/design.md` (it shows the changes first only when they are serious or many).
 - Setting `status: Shipped`.
 - Commit, push or pull request.
