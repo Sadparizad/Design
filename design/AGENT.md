@@ -7,10 +7,9 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Find the feature. Its folder is `features/<name>/`. If the designer does not say which feature, list the folders in `features/` (not `_template`) and ask.
 2. Read only the files the job lists below. If a file is empty or has only `<placeholders>`, say so, do not guess its content, and carry on with "TBD".
 3. Do the job yourself. Ask first only where the job says **Ask first**.
-4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer.
-5. Do not commit or push unless the designer asks.
-6. When the designer corrects your output, ask once: "Should I record this as a rule?" If yes, add it as one short line to `AGENT.md` (how you work) or `product/design.md` (how the product looks), whichever fits. If no, do nothing more.
-7. End every reply in this form:
+4. Do not commit or push unless the designer asks.
+5. When the designer corrects your output, ask once: "Should I record this as a rule?" If yes, add it as one short line to `AGENT.md` (how you work) or `product/design.md` (how the product looks), whichever fits. If no, do nothing more.
+6. End every reply in this form:
    - **Done:** what you did, in one or two lines.
    - **Next:** what the designer should do now, or what you can do next. Always give one clear next step.
 
@@ -29,16 +28,6 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 ## What to do when the designer says...
 
-### "Here is a PRD" or "I want a new feature..."
-
-1. Read the files the skill lists: `product/product-prd.md`, `product/persona.md`, `product/user-journey.md`, `product/design.md`, the module feature list (ask once if you do not have it), `features/_template/spec.md`, and the other features' specs. If the PRD is a link, open it.
-2. Run the skill `spec-from-prd`.
-3. Update: `features/<name>/spec.md` and `features/<name>/strings.json`.
-4. Update: the feature `README.md`. Set `status: Spec`, set `started` to today, and set `owner` if you know the name. Leave `shipped` empty until the feature ships. The folder name is lowercase words joined with hyphens.
-5. **Ask first:** if `features/<name>/` already has a spec with content, write `spec.new.md` instead.
-6. Reply with the number of stories, checks and open questions, and the top two or three open questions.
-7. Next: answer the open questions, then complete the design in Figma.
-
 ### "Here is the Figma handoff link"
 
 1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
@@ -56,9 +45,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
 2. Run the skill `complete-figma-from-spec`. It needs a `/design/` link to the designer's section.
-3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
-4. Reply with the issues, one bullet each, as the skill says.
-5. Next: decide each issue and review the design in Figma, then share the Figma link for handoff.
+3. Next: review the design in Figma, then share the Figma link for handoff.
 
 ### "Change a text"
 
