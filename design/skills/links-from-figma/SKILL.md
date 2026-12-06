@@ -1,11 +1,11 @@
 ---
 name: links-from-figma
-description: Takes one Figma link to a handoff page or section and writes a link with a one-line title for every frame into the feature's design/figma.md. Use when the designer says "figma frame links" or shares a handoff link and wants the frames listed.
+description: Takes one Figma link to a handoff page or section and writes a link with a one-line title for every frame into the feature's README.md. Use when the designer says "figma frame links" or shares a handoff link and wants the frames listed.
 ---
 
 # links-from-figma
 
-Turn one Figma link into a list of frames. Each frame gets a one-line title and its own link, and the list goes into the feature's `design/figma.md`. Later, an agent can read that file and go through the handoff screen by screen, with a link to every frame. Never invent what a frame shows.
+Turn one Figma link into a list of frames. Each frame gets a one-line title and its own link, and the list goes into the feature's `README.md`. Later, an agent can read that file and go through the handoff screen by screen, with a link to every frame. Never invent what a frame shows.
 
 ## Inputs
 
@@ -14,7 +14,7 @@ Turn one Figma link into a list of frames. Each frame gets a one-line title and 
 
 ## Step 1: Read first
 
-- `design/features/<name>/design/figma.md`: the file you will write to. Keep its header and every line that is not in the "Handoff frames" list.
+- `design/features/<name>/README.md`: the file you will write to. Keep its header and every line that is not in the "Handoff frames" list.
 - `design/features/<name>/spec.md`: use its words (screen names, states) in the titles.
 
 If `design/features/<name>/` does not exist, stop and tell the designer. Do not create the feature folder.
@@ -50,7 +50,7 @@ Build each link from the file key and the frame's node ID. Write the node ID wit
 
 Take `<fileName>` from the link the designer gave you.
 
-In `design/features/<name>/design/figma.md`, put one line per frame under the `## Handoff frames` heading. Add the heading at the end of the file if it is not there:
+In `design/features/<name>/README.md`, put one line per frame under the `## Handoff frames` heading. Add the heading right after the `## Links` section if it is not there:
 
 ```
 - Payment list: [Figma frame](https://www.figma.com/design/<fileKey>/<fileName>?node-id=1-2)
@@ -76,6 +76,6 @@ Rules for the update:
 
 Reply in the designer's language, in a few lines:
 
-- How many frames you listed, and where (`design/features/<name>/design/figma.md`).
+- How many frames you listed, and where (`design/features/<name>/README.md`).
 - Frames you could not name (`Unclear frame`), and lines whose frame is no longer in Figma.
 - Anything you skipped, such as hidden layers or non-frame layers.
