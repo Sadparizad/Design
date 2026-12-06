@@ -45,8 +45,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
 2. Run the skill `complete-figma-from-spec`. It needs a `/design/` link to the designer's section.
-3. Reply with the issues, one bullet each, as the skill says.
-4. Next: decide each issue and review the design in Figma, then share the Figma link for handoff.
+3. Next: decide each issue and review the design in Figma, then share the Figma link for handoff.
 
 ### "Change a text"
 
