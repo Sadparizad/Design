@@ -7,10 +7,9 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Find the feature. Its folder is `features/<name>/`. If the designer does not say which feature, list the folders in `features/` (not `_template`) and ask.
 2. Read only the files the job lists below. If a file is empty or has only `<placeholders>`, say so, do not guess its content, and carry on with "TBD".
 3. Do the job yourself. Ask first only where the job says **Ask first**.
-4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer.
-5. Do not commit or push unless the designer asks.
-6. When the designer corrects your output, ask once: "Should I record this as a rule?" If yes, add it as one short line to `AGENT.md` (how you work) or `product/design.md` (how the product looks), whichever fits. If no, do nothing more.
-7. End every reply in this form:
+4. Do not commit or push unless the designer asks.
+5. When the designer corrects your output, ask once: "Should I record this as a rule?" If yes, add it as one short line to `AGENT.md` (how you work) or `product/design.md` (how the product looks), whichever fits. If no, do nothing more.
+6. End every reply in this form:
    - **Done:** what you did, in one or two lines.
    - **Next:** what the designer should do now, or what you can do next. Always give one clear next step.
 
