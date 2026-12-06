@@ -25,7 +25,6 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 | Feature spec | `features/<name>/spec.md` |
 | Feature texts | `features/<name>/strings.json` |
 | Feature Figma links | `features/<name>/README.md` ("Links" and "Handoff frames") |
-| Feature prototype | `features/<name>/design/prototype/` |
 | Feature status, owner, dates | `features/<name>/README.md` (top fields) |
 
 ## What to do when the designer says...
@@ -46,7 +45,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 2. Run the skill `handoff-figma-to-repo`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
 3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
-5. Next: share the feature with the developers, or say "build the prototype".
+5. Next: share the feature with the developers.
 
 ### "Here is the design system or user flow link"
 
@@ -61,24 +60,11 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 4. Reply with the issues, one bullet each, as the skill says.
 5. Next: decide each issue and review the design in Figma, then share the Figma link for handoff.
 
-### "Build the prototype"
-
-1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.
-2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `handoff-figma-to-repo` first.
-3. Use texts only from `strings.json`. If you need a new text, add it to `strings.json` and to "Strings used" in `spec.md`.
-4. Use the tokens from `design.md`. If `design.md` is empty, use the values from Figma and say so. Do not invent tokens.
-5. Update: `features/<name>/design/prototype/<variant id>/`, one folder per variant, each a self-contained web page with an `index.html` that works on its own (relative links only).
-6. Update: the feature `README.md`. Set `status: In progress`.
-7. **Ask first:** if the prototype folder already has files, before you replace them.
-8. Reply with the screens you built and the frames you did not cover.
-9. Next: review the prototype with the designer.
-
 ### "Change a text"
 
 1. Read `strings.json` and `spec.md`.
 2. Update: `strings.json` and "Strings used" in `spec.md`. Keys look like `feature.area.name`.
-3. If a prototype exists, update the text there too.
-4. Next: review the prototype again if it changed.
+3. Next: check that the design in Figma shows the new text.
 
 ### "I pushed the front end" or "update design.md"
 
