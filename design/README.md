@@ -2,7 +2,7 @@
 
 This folder holds the design work for the product: feature specs, the rules the AI agent follows, the design system links and the skills.
 
-## Important files
+## Quick access
 
 | File | What it is |
 |---|---|
