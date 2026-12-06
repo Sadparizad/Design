@@ -26,8 +26,6 @@ Git carries these files to and from GitHub.
 5. **Implement.** The front end is built from the design and pushed to the repo.
 6. **Update `design.md`.** When a new version of the front end is pushed, run the `update-design-md` skill. It updates `product/design.md` if the UI changes call for it.
 
-Optional, before handoff: run the `design-qa` skill to check a prototype against Figma, `product/design.md` and the spec.
-
 ## Starting a new feature
 
 1. Copy `features/_template` to `features/<feature-name>`. Use lowercase words joined with hyphens.
