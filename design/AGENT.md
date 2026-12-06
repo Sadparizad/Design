@@ -20,6 +20,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 | Product facts (languages, platforms, owners) | `product/product-prd.md` |
 | Users | `product/persona.md`, `product/user-journey.md` |
 | Design language and tokens | `product/design.md` |
+| Tone of voice for all texts | `product/tone-of-voice.md` |
 | Design system links | `product/design-system/figma.md` |
 | Feature spec | `features/<name>/spec.md` |
 | Feature texts | `features/<name>/strings.json` |
@@ -43,14 +44,14 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 ### "Complete this design in Figma"
 
-1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
+1. Read `features/<name>/spec.md`, `strings.json`, `product/tone-of-voice.md`, and the files the skill lists.
 2. Run the skill `complete-figma-from-spec`. It needs a `/design/` link to the designer's section.
 3. Next: review the design in Figma, then share the Figma link for handoff.
 
 ### "Change a text"
 
-1. Read `strings.json` and `spec.md`.
-2. Update: `strings.json` and "Strings used" in `spec.md`. Keys look like `feature.area.name`.
+1. Read `strings.json`, `spec.md` and `product/tone-of-voice.md`.
+2. Update: `strings.json` and "Strings used" in `spec.md`. Keys look like `feature.area.name`. Write the text from `tone-of-voice.md`.
 3. Next: check that the design in Figma shows the new text.
 
 ### "I pushed the front end" or "update design.md"
