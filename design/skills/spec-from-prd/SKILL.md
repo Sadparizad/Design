@@ -1,6 +1,6 @@
 ---
 name: spec-from-prd
-description: Write a new feature spec.md from a PRD and the product files (personas, journey map, module feature list, design language). Use when the designer shares a PRD or says "write the spec".
+description: Write a new feature spec.md from a PRD and the product files (personas, journey map, module feature list, design language, tone of voice). Use when the designer shares a PRD or says "write the spec".
 ---
 
 # spec-from-prd
@@ -25,6 +25,7 @@ Read these files before you write anything. Read each one once. If a file is emp
 | `design/product/user-journey.md` | Where this feature sits in the user's journey: what comes before and after, entry and exit points, and the moments that go wrong. |
 | The module feature list | What the other features of this module do, so the spec shows what this feature depends on and what it must not repeat. Take it from the designer; ask once if it is missing. |
 | `design/product/design.md` | The design language and patterns, so the States and Strings use the product's own patterns for empty, error, loading and long text. Read it for patterns, not for colours. |
+| `design/product/tone-of-voice.md` | The voice, tone and rules for every text. All strings are written from this file. |
 | `design/features/*/spec.md` (other features, not `_template`) | So the stories, states and string keys do not repeat or clash with other features. |
 
 Skip `design/product/design-system/` for now: the spec does not design screens.
@@ -32,7 +33,7 @@ Skip `design/product/design-system/` for now: the spec does not design screens.
 ## Step 2: Create the feature folder
 
 - Copy `design/features/_template/` to `design/features/<name>/`.
-- If `design/features/<name>/` already exists and its `spec.md` has content, do **not** overwrite it. Write the new version to `spec.new.md` next to it, and tell the designer. Never overwrite hand edits.
+- If `design/features/<name>/` already exists, do not copy the template over it. Update the files in it.
 
 ## Step 3: Fill `spec.md`
 
@@ -48,7 +49,7 @@ Keep every heading from the template, in the same order, even if a section ends 
 | User stories | Cover each persona the PRD or the journey map says will use the feature, and each step of the journey that this feature owns. One row for each user need, in the form: As a <user>, I want <action>, so that <benefit>. IDs are `US-01`, `US-02`, and so on, in order. One need per story. Do not mix two needs in one row. |
 | Acceptance checks | At least one check for each story. Use: Given <situation>, when <action>, then <result>. The "For" column holds the story ID. |
 | States | Keep the template rows. Write "Yes" in "Needed" for each state the stories need. Always think about Empty, Error and Long text. Mark "RTL layout" as needed if `product-prd.md` says the product supports RTL. Add rows for states that are special to this feature. |
-| Strings used | Draft the words for the main screens. One row for each: a key (`feature.area.name`), the text, and where it appears. Also write the same keys to the feature's `strings.json` (or to the central strings file, if `design/AGENT.md` names one). |
+| Strings used | Draft the words for the main screens. One row for each: a key (`feature.area.name`), the text, and where it appears. Also write the same keys to the feature's `strings.json` (or to the central strings file, if `design/AGENT.md` names one). Write every text from `design/product/tone-of-voice.md`: its voice, the tone for the situation, the structure of titles, buttons and messages, and its word lists. Before you finish, check each string against it. If the file is empty or has only placeholders, say so, write plain neutral texts, and list that in the open questions. |
 | Open questions | Everything the PRD and the product files leave unclear, and every place where two of them disagree. Each row has an owner and a temporary answer, so the work can go on. Use a role (PM, Engineering, Design) when you do not know a name. |
 | Decisions | Only decisions the PRD states clearly, with who and when. If there are none, leave the table with its placeholder row removed. Never invent a decision. |
 
@@ -69,6 +70,7 @@ Rules for the text:
 - [ ] Every open question has an owner and a temporary answer.
 - [ ] No template placeholder like `<Question>` is left, except in sections you left empty on purpose.
 - [ ] Every key in "Strings used" is also in `strings.json`.
+- [ ] Every string follows `tone-of-voice.md` (or the reply says the file is empty).
 - [ ] If the feature's `README.md` has a stage field, set it to Spec.
 
 ## Step 5: Tell the designer

@@ -20,6 +20,7 @@ Finish the design of one journey in Figma. The designer has drawn a few key scre
 - The journey's spec: `design/features/<journey>/spec.md` and `strings.json` (stories, acceptance checks, States table, strings).
 - The PRD set for rules and edge cases: `design/product/product-prd.md`, `design/product/user-journey.md`, and a module feature list if there is one.
 - The look of the product: `design/product/design.md` and the design system links in `design/product/design-system/figma.md`.
+- The voice of the product: `design/product/tone-of-voice.md`.
 
 Load the `figma:figma-use` skill before any `use_figma` call.
 
@@ -43,7 +44,7 @@ Load the `figma:figma-use` skill before any `use_figma` call.
 - Follow the designer's visual language and the design system.
 - Reuse the design system's components as instances, and bind every fill, stroke, text style, spacing and radius to its variables and tokens. Check for raw values before you finish.
 - If a component lacks a needed variant, use the closest variant. Tell the designer in your reply and in an annotation.
-- UI copy in Persian, RTL, from `strings.json`, in the tone of the designer's screens. If a text you need is not in `strings.json`, write it in the same tone, and list it in your reply as missing from `strings.json`. Do not add it to the file.
+- UI copy in Persian, RTL, from `strings.json`, in the tone of `design/product/tone-of-voice.md`. If a text you need is not in `strings.json`, write it from the same file, and list it in your reply as missing from `strings.json`. Do not add it to the file.
 - Do not design connectivity states (offline, no internet, connecting, reconnecting) unless the spec has them.
 
 ## Step 4: Name and arrange

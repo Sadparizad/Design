@@ -12,6 +12,7 @@ This folder holds the design work for the product: feature specs, the rules the 
 | [`persona.md`](product/persona.md) | The users |
 | [`user-journey.md`](product/user-journey.md) | The user journey map |
 | [`design.md`](product/design.md) | Design language and tokens |
+| [`tone-of-voice.md`](product/tone-of-voice.md) | The voice and tone of every text, and the rules strings follow |
 | [`figma.md`](product/design-system/figma.md) | Links to the design system Figma files |
 | [`spec.md template`](features/_template/spec.md) | The template for a feature spec |
 | [`strings.json template`](features/_template/strings.json) | The template for a feature's texts |
@@ -30,7 +31,7 @@ Git carries these files to and from GitHub.
 
 | Folder | What is in it |
 |---|---|
-| `product/` | Product facts, personas, design language, design system links |
+| `product/` | Product facts, personas, design language, tone of voice, design system links |
 | `features/` | One folder per feature: README (status and links), spec, strings |
 | `skills/` | Instructions the agent follows for a repeatable job |
 
@@ -59,7 +60,7 @@ Git carries these files to and from GitHub.
 
 The agent starts from `AGENT.md`. Before it designs or writes anything, it reads:
 
-- `product/`: the PRD, personas, journey map, `design.md` and the design system links.
+- `product/`: the PRD, personas, journey map, `design.md`, `tone-of-voice.md` and the design system links.
 - The feature's `spec.md` and `strings.json`.
 
 When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run complete-figma-from-spec on <feature-name>".
