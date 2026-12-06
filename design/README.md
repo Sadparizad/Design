@@ -34,9 +34,9 @@ Git carries these files to and from GitHub.
 ## How a feature moves
 
 1. **PRD to spec.** Run the `spec-from-prd` skill. It writes the feature's `spec.md` and `strings.json`.
-2. **Complete the design.** Run the `complete-design-in-figma` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
+2. **Complete the design.** Run the `complete-figma-from-spec` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
 3. **Review.** The designer reviews the finished design in Figma.
-4. **Handoff.** The designer runs the `links-from-figma` skill on the one Figma link. The agent pulls out the link of every frame, with a title, and puts them in the feature's `README.md`. The designer shares the feature with the developers and sets `status` in the same file.
+4. **Handoff.** The designer runs the `handoff-figma-to-repo` skill on the one Figma link. The agent pulls out the link of every frame, with a title, and puts them in the feature's `README.md`. The designer shares the feature with the developers and sets `status` in the same file.
 5. **Implement.** The front end is built from the design and pushed to the repo.
 6. **Update `design.md`.** When a new version of the front end is pushed, run the `update-design-md` skill. It updates `product/design.md` if the UI changes call for it.
 
@@ -45,8 +45,8 @@ Git carries these files to and from GitHub.
 | Skill | Use it when |
 |---|---|
 | `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md`. It also reads the personas, journey map, module feature list and `design.md` |
-| `links-from-figma` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
-| `complete-design-in-figma` | The rest of a journey must be designed in Figma from the spec, starting from the designer's own screens |
+| `handoff-figma-to-repo` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
+| `complete-figma-from-spec` | The rest of a journey must be designed in Figma from the spec, starting from the designer's own screens |
 | `update-design-md` | A new version of the front end is pushed, and `product/design.md` may need to follow the UI |
 
 ## Working with the AI agent
@@ -56,4 +56,4 @@ The agent starts from `AGENT.md`. Before it designs or writes anything, it reads
 - `product/`: the PRD, personas, journey map, `design.md` and the design system links.
 - The feature's `spec.md` and `strings.json`.
 
-When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run complete-design-in-figma on <feature-name>".
+When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run complete-figma-from-spec on <feature-name>".

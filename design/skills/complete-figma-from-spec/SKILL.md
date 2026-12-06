@@ -1,9 +1,9 @@
 ---
-name: complete-design-in-figma
+name: complete-figma-from-spec
 description: Complete a journey's hi-fi design in Figma from its spec.md and the PRD, starting from the designer's own screens. Use when the designer shares a Figma link and asks to finish a journey (e.g. J3).
 ---
 
-# complete-design-in-figma
+# complete-figma-from-spec
 
 Finish the design of one journey in Figma. The designer has drawn a few key screens; you fill in every other screen and state, in the same visual language, using the design system.
 

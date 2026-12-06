@@ -43,7 +43,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Here is the Figma handoff link"
 
 1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
-2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
+2. Run the skill `handoff-figma-to-repo`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
 3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
 5. Next: share the feature with the developers, or say "build the prototype".
@@ -56,7 +56,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Complete this design in Figma"
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
-2. Run the skill `complete-design-in-figma`. It needs a `/design/` link to the designer's section.
+2. Run the skill `complete-figma-from-spec`. It needs a `/design/` link to the designer's section.
 3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
 4. Reply with the issues, one bullet each, as the skill says.
 5. Next: decide each issue, then hand off.
@@ -64,7 +64,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Build the prototype"
 
 1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.
-2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `links-from-figma` first.
+2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `handoff-figma-to-repo` first.
 3. Use texts only from `strings.json`. If you need a new text, add it to `strings.json` and to "Strings used" in `spec.md`.
 4. Use the tokens from `design.md`. If `design.md` is empty, use the values from Figma and say so. Do not invent tokens.
 5. Update: `features/<name>/design/prototype/<variant id>/`, one folder per variant, each a self-contained web page with an `index.html` that works on its own (relative links only).
