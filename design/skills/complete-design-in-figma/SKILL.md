@@ -75,7 +75,7 @@ Use Figma's native annotations, on the frames, not as text layers. Write a mediu
 
 Reply in a few lines, in the designer's language:
 
-- The link to the new section, and how many screens there are (theirs and new).
+- The link to the new section.
 - Where you could not follow the design system, and what you did instead.
 - Texts missing from `strings.json`, and anything in the spec that looks wrong or incomplete.
 - The defaults you chose (one line each).
