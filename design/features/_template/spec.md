@@ -3,13 +3,13 @@
 <!--
 - The designer owns this file. For a problem in a file you do not own, add an open question.
 - Only user stories have IDs (US-01, US-02...). They are permanent: never reuse or renumber them.
-- Do not rename the headings. The shell reads them.
+- Do not rename the headings.
 - Remove these comments when the spec is ready.
 -->
 
 ## Summary
 
-<!-- One or two sentences: what this feature is and who it is for. The shell shows this under the title. -->
+<!-- One or two sentences: what this feature is and who it is for. -->
 
 ## Problem
 
@@ -17,7 +17,7 @@
 
 ## Evidence
 
-<!-- Numbers, quotes, links to research or tickets. If you have none yet, leave this section empty. The shell hides it. -->
+<!-- Numbers, quotes, links to research or tickets. If you have none yet, leave this section empty. -->
 
 - 
 
@@ -76,7 +76,7 @@
 
 ## Decisions
 
-<!-- Move a closed question here. The shell shows the latest decision in the Pick section. -->
+<!-- Move a closed question here. -->
 
 | Decision | Date | Decided by | Related story |
 |---|---|---|---|

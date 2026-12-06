@@ -9,9 +9,9 @@ shipped:
 # <Feature name>
 
 <!--
-- The Hub reads only the five fields above. Write any notes below this line.
-- status: In progress, In review or Shipped. Any other value is shown as written, with no colour.
-- started and shipped: dates as YYYY-MM-DD. Leave shipped empty until the feature ships; the list shows "Open".
+- Write any notes below this line.
+- status: Spec, In progress, In review or Shipped.
+- started and shipped: dates as YYYY-MM-DD. Leave shipped empty until the feature ships.
 -->
 
 <Two or three sentences: what problem this feature solves, and for whom.>

@@ -1,19 +1,13 @@
-```bash
-cd design/hub && npm start
-```
-
 # Design
 
 This folder holds the design work for the product: feature specs, the rules the AI agent follows, the design system links and the skills.
 
-The command above starts the **Design Hub**, a small app that shows these files in your browser. It only runs on your computer, and it reads and saves the files in this folder directly. The first run sets itself up and takes about a minute. It needs [Node.js](https://nodejs.org) 22.12 or newer.
-
 ## Staying in sync with GitHub
 
-The Hub does not talk to GitHub. It changes the files on your computer, and Git carries them to and from GitHub.
+Git carries these files to and from GitHub.
 
 - Before you start working, pull the latest changes.
-- After you save in the Hub, push your changes.
+- After you change files, push your changes.
 
 ## What lives where
 
@@ -22,8 +16,6 @@ The Hub does not talk to GitHub. It changes the files on your computer, and Git 
 | `product/` | Product facts, personas, design language, design system links |
 | `features/` | One folder per feature: spec, strings, design |
 | `skills/` | Instructions the agent follows for a repeatable job |
-| `shell/` | The prototype shell |
-| `hub/` | The Design Hub app itself |
 
 ## How a feature moves
 
@@ -36,7 +28,7 @@ The Hub does not talk to GitHub. It changes the files on your computer, and Git 
 ## Starting a new feature
 
 1. Copy `features/_template` to `features/<feature-name>`. Use lowercase words joined with hyphens.
-2. Fill in the fields at the top of the new `README.md`: `status`, `owner`, `preview`, `started` and `shipped`. The Hub reads only these five fields.
+2. Fill in the fields at the top of the new `README.md`: `status`, `owner`, `preview`, `started` and `shipped`.
 3. Leave `shipped` empty until the feature ships. The list shows it as "Open".
 
 ## Skills
@@ -57,7 +49,3 @@ The agent starts from `AGENT.md`. Before it designs or writes anything, it reads
 - The feature's `spec.md` and `strings.json`.
 
 When the agent has a skill for the job, it follows the skill's steps. Tell it the skill name, for example "run design-qa on <feature-name>".
-
-## Published Hub
-
-Every push to `main` that changes `design/` publishes a read-only copy of the Hub to GitHub Pages: <https://sadparizad.github.io/Design/>. It shows the files but cannot edit them. To edit, run the Hub on your computer.
