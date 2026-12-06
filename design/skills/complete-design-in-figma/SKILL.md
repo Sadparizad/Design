@@ -73,9 +73,17 @@ Use Figma's native annotations, on the frames, not as text layers. Write a mediu
 
 ## Step 7: Tell the designer
 
-Reply in a few lines, in the designer's language:
+Reply in the designer's language, clearly, in bullet points. The designer reads it and decides each issue one by one, so never merge issues into one paragraph.
 
-- The link to the new section.
-- Where you could not follow the design system, and what you did instead.
-- Texts missing from `strings.json`, and anything in the spec that looks wrong or incomplete.
-- The defaults you chose (one line each).
+Start with one line: the link to the new section.
+
+Then list every issue as its own bullet. Put each in one of these groups, and skip a group that has nothing:
+
+- **Design system gaps:** one bullet for each place you could not follow the design system. Say where it is (frame name), what was missing, and what you used instead.
+- **Missing texts:** one bullet for each text you needed that is not in `strings.json`. Give the text you wrote and the frame it is in.
+- **Spec problems:** one bullet for each thing in the spec that looks wrong, unclear or incomplete. Say what it is, and what you did in the design.
+- **Defaults you chose:** one bullet for each default. Say what the spec left open, what you chose, and the frame where it is.
+
+In every bullet, end with what the designer needs to decide, as a short question or a clear "no action needed".
+
+If a group is empty, do not mention it. If there are no issues at all, say so in one line.
