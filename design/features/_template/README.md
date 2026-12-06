@@ -18,9 +18,18 @@ shipped:
 
 ## Links
 
+One line for each link, in this form.
+
 - Spec: <link>
-- Figma: <link>
 - Prototype: <link>
+- Designs: [Figma file](<link>)
+- Flow: [Figjam file](<link>)
+
+## Handoff frames
+
+One line for each frame in the handoff, in reading order. The `links-from-figma` skill fills this list from one Figma link.
+
+- <One-line title>: [Figma frame](<link>)
 
 ## People
 
@@ -36,4 +45,3 @@ shipped:
 
 - `spec.md`: what the feature does and how it behaves
 - `strings.json`: every text the user sees
-- `design/`: Figma links, references and prototype

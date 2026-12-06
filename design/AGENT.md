@@ -23,9 +23,8 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 | Design system links | `product/design-system/figma.md` |
 | Feature spec | `features/<name>/spec.md` |
 | Feature texts | `features/<name>/strings.json` |
-| Feature Figma links | `features/<name>/design/figma.md` |
+| Feature Figma links | `features/<name>/README.md` ("Links" and "Handoff frames") |
 | Feature prototype | `features/<name>/design/prototype/` |
-| Feature references (images, notes) | `features/<name>/design/refs/` |
 | Feature status, owner, dates | `features/<name>/README.md` (top fields) |
 
 ## What to do when the designer says...
@@ -42,9 +41,9 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 ### "Here is the Figma handoff link"
 
-1. Read `features/<name>/design/figma.md` and `features/<name>/spec.md`.
+1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
 2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
-3. Update: `features/<name>/design/figma.md`.
+3. Update: the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
 5. Next: say "build the prototype".
 
@@ -55,8 +54,8 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 ### "Build the prototype"
 
-1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, `design/figma.md`.
-2. Open every frame link in `design/figma.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `links-from-figma` first.
+1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.
+2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `links-from-figma` first.
 3. Use texts only from `strings.json`. If you need a new text, add it to `strings.json` and to "Strings used" in `spec.md`.
 4. Use the tokens from `design.md`. If `design.md` is empty, use the values from Figma and say so. Do not invent tokens.
 5. Update: `features/<name>/design/prototype/<variant id>/`, one folder per variant, each a self-contained web page with an `index.html` that works on its own (relative links only). The Hub shows it in the Prototype tab and opens it alone from the arrow button.
@@ -67,7 +66,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 ### "Check the prototype" or "run QA"
 
-1. Read `spec.md`, `product/design.md`, `design/figma.md` (and open its frames), and the prototype.
+1. Read `spec.md`, `product/design.md`, the "Handoff frames" in the feature `README.md` (and open them), and the prototype.
 2. Run the skill `design-qa`.
 3. Reply in chat only, grouped by Figma, `design.md` and spec. Do not change the prototype.
 4. Update: if nothing is wrong, set `status: In review` in the feature `README.md`.
