@@ -26,12 +26,6 @@ Git carries these files to and from GitHub.
 5. **Implement.** The front end is built from the design and pushed to the repo.
 6. **Update `design.md`.** When a new version of the front end is pushed, run the `update-design-md` skill. It updates `product/design.md` if the UI changes call for it.
 
-## Starting a new feature
-
-1. Copy `features/_template` to `features/<feature-name>`. Use lowercase words joined with hyphens.
-2. Fill in the fields at the top of the new `README.md`: `status`, `owner`, `preview`, `started` and `shipped`.
-3. Leave `shipped` empty until the feature ships. The list shows it as "Open".
-
 ## Skills
 
 | Skill | Use it when |
