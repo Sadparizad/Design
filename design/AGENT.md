@@ -7,7 +7,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Find the feature. Its folder is `features/<name>/`. If the designer does not say which feature, list the folders in `features/` (not `_template`) and ask.
 2. Read only the files the job lists below. If a file is empty or has only `<placeholders>`, say so, do not guess its content, and carry on with "TBD".
 3. Do the job yourself. Ask first only where the job says **Ask first**.
-4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer. The one exception: when a skill says to update a file (for example `complete-design-in-figma` updates `spec.md` and `strings.json`), update that file in place.
+4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer.
 5. Do not commit or push unless the designer asks.
 6. When the designer corrects your output, ask once: "Should I record this as a rule?" If yes, add it as one short line to `AGENT.md` (how you work) or `product/design.md` (how the product looks), whichever fits. If no, do nothing more.
 7. End every reply in this form:
@@ -46,19 +46,20 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
 3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
-5. Next: say "complete this journey in Figma", or "build the prototype".
+5. Next: say "complete this design in Figma", or "build the prototype".
 
 ### "Here is the design system or user flow link"
 
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
 2. Next: share the feature's Figma link, or say which job comes next.
 
-### "Complete this journey in Figma"
+### "Complete this design in Figma"
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
 2. Run the skill `complete-design-in-figma`. It needs a `/design/` link to the designer's section.
-3. Update: the new section in Figma, `spec.md` (Open questions and Decisions), `strings.json`, and the "Links" section in the feature `README.md`.
-4. Next: review the new screens in Figma, then say "run design QA".
+3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
+4. Reply with the issues, one bullet each, as the skill says.
+5. Next: decide each issue, then say "run design QA" or hand off.
 
 ### "Build the prototype"
 
