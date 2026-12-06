@@ -88,6 +88,14 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 3. If a prototype exists, update the text there too.
 4. Next: run QA again if the prototype changed.
 
+### "I pushed the front end" or "update design.md"
+
+1. Read `product/design.md` and the skill `update-design-md`.
+2. Run the skill `update-design-md`. It looks only at the UI code that changed since `design.md` was last changed.
+3. Update: `product/design.md`, directly. If the changes are serious or many, show the list first and wait for a yes.
+4. Reply with each change and the code file it came from, and what you found but did not change. Or say "design.md is still correct".
+5. Next: commit `design.md` together with the front-end push.
+
 ### "It shipped" or "hand off"
 
 1. Read the feature `README.md`.
@@ -102,6 +110,6 @@ Ask one short question to find out which job it is. Do not guess.
 
 - Replacing a file that has hand-written content.
 - Deleting or renaming a story or a file.
-- Editing `product/` files (adding a Figma link line to `product/design-system/figma.md` is fine without asking).
+- Editing `product/` files. Two exceptions need no asking: adding a Figma link line to `product/design-system/figma.md`, and the `update-design-md` job on `product/design.md` (it shows the changes first only when they are serious or many).
 - Setting `status: Shipped`.
 - Commit, push or pull request.
