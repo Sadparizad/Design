@@ -79,4 +79,3 @@ Reply in a few lines, in the designer's language:
 - Where you could not follow the design system, and what you did instead.
 - Texts missing from `strings.json`, and anything in the spec that looks wrong or incomplete.
 - The defaults you chose (one line each).
-- A map from screens to story IDs, so coverage is visible.
