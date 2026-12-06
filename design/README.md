@@ -8,12 +8,12 @@ This folder holds the design work for the product: feature specs, the rules the 
 |---|---|
 | [`AGENT.md`](AGENT.md) | The guide the AI agent starts from, with its rules and jobs |
 | [`product-prd.md`](product/product-prd.md) | Product facts: languages, platforms, owners |
-| [`product/persona.md`](product/persona.md) | The users |
-| [`product/user-journey.md`](product/user-journey.md) | The user journey map |
-| [`product/design.md`](product/design.md) | Design language and tokens |
-| [`product/design-system/figma.md`](product/design-system/figma.md) | Links to the design system Figma files |
-| [`features/_template/spec.md`](features/_template/spec.md) | The template for a feature spec |
-| [`features/_template/strings.json`](features/_template/strings.json) | The template for a feature's texts |
+| [`persona.md`](product/persona.md) | The users |
+| [`user-journey.md`](product/user-journey.md) | The user journey map |
+| [`design.md`](product/design.md) | Design language and tokens |
+| [`figma.md`](product/design-system/figma.md) | Links to the design system Figma files |
+| [`spec.md template`](features/_template/spec.md) | The template for a feature spec |
+| [`strings.json template`](features/_template/strings.json) | The template for a feature's texts |
 | [`skills/`](skills/) | One folder for each skill the agent follows |
 
 ## Staying in sync with GitHub
