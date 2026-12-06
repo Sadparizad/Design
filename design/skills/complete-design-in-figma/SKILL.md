@@ -73,7 +73,7 @@ Use Figma's native annotations, on the frames, not as text layers. Write a mediu
 
 ## Step 7: Tell the designer
 
-Reply in the designer's language, clearly, in bullet points. The designer reads it and decides each issue one by one, so never merge issues into one paragraph.
+Reply in the designer's language, clearly, in bullet points. Never merge issues into one paragraph.
 
 Start with one line: the link to the new section.
 
