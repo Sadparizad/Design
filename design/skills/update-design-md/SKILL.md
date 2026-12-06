@@ -48,7 +48,8 @@ If nothing qualifies, do not edit the file. Say "design.md is still correct" and
 
 ## Step 4: Update
 
-- Edit `design/product/design.md` in place. Use the same sections and the same wording style it already has.
+- Edit `design/product/design.md` directly, in place, without asking first.
+- **Exception:** if the changes are serious or many (for example, several new sections, or any change to a rule the designer already wrote), do not edit yet. Show the designer the list of planned changes and wait for a yes. Use the same sections and the same wording style it already has.
 - Change only what the code shows. Keep every line the designer wrote that the code does not contradict.
 - Do not delete a rule because the code does not use it yet. List it in your reply as "not seen in the code" and let the designer decide.
 - Where the code and `design.md` disagree and you cannot tell which is right, do not choose. List it in your reply.
