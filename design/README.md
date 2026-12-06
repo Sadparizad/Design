@@ -19,7 +19,7 @@ Git carries these files to and from GitHub.
 
 ## How a feature moves
 
-1. **PRD to spec.** Run the `spec-from-product` skill. It writes the feature's `spec.md` and `strings.json`.
+1. **PRD to spec.** Run the `spec-from-prd` skill. It writes the feature's `spec.md` and `strings.json`.
 2. **Key screens.** The designer draws the key screens of the journey in Figma and adds the Figma links to the "Links" section of the feature's `README.md`. Run the `links-from-figma` skill on the handoff link if you want every frame listed with a title.
 3. **Complete the design.** Run the `complete-design-in-figma` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
 4. **Handoff.** The designer reviews the finished design, shares it with the developers, and sets `status` in the feature's `README.md`.
@@ -38,7 +38,7 @@ Optional, before handoff: run the `design-qa` skill to check a prototype against
 
 | Skill | Use it when |
 |---|---|
-| `spec-from-product` | You have a PRD, a link or a few sentences and need a new `spec.md`. It also reads the personas, journey map, module feature list and `design.md` |
+| `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md`. It also reads the personas, journey map, module feature list and `design.md` |
 | `links-from-figma` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
 | `complete-design-in-figma` | The designer drew the key screens of a journey in Figma, and every other screen and state must be designed from the spec |
 | `update-design-md` | A new version of the front end is pushed, and `product/design.md` may need to follow the UI |

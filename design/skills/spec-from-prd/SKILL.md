@@ -1,9 +1,9 @@
 ---
-name: spec-from-product
+name: spec-from-prd
 description: Write a new feature spec.md from a PRD and the product files (personas, journey map, module feature list, design language). Use when the designer shares a PRD or says "write the spec".
 ---
 
-# spec-from-product
+# spec-from-prd
 
 Write the spec for one feature, from a PRD or from a few sentences, together with what the product files say about the users, the journey and the design language. The PRD often does not say everything, so the product files fill the gaps and make the spec complete. The spec is the first thing every person and every agent reads, so it must be clear and honest. Never invent facts.
 
