@@ -38,7 +38,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 4. Update: the feature `README.md`. Set `status: Spec`, set `started` to today, and set `owner` if you know the name.
 5. **Ask first:** if `features/<name>/` already has a spec with content, write `spec.new.md` instead.
 6. Reply with the number of stories, checks and open questions, and the top two or three open questions.
-7. Next: answer the open questions, then share the Figma handoff link.
+7. Next: answer the open questions, then complete the design in Figma.
 
 ### "Here is the Figma handoff link"
 
@@ -46,7 +46,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
 3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
-5. Next: say "complete this design in Figma", or "build the prototype".
+5. Next: share the feature with the developers, or say "build the prototype".
 
 ### "Here is the design system or user flow link"
 

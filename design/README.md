@@ -20,9 +20,9 @@ Git carries these files to and from GitHub.
 ## How a feature moves
 
 1. **PRD to spec.** Run the `spec-from-prd` skill. It writes the feature's `spec.md` and `strings.json`.
-2. **Key screens.** The designer draws the key screens of the journey in Figma and adds the Figma links to the "Links" section of the feature's `README.md`. Run the `links-from-figma` skill on the handoff link if you want every frame listed with a title.
-3. **Complete the design.** Run the `complete-design-in-figma` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
-4. **Handoff.** The designer reviews the finished design, shares it with the developers, and sets `status` in the feature's `README.md`.
+2. **Complete the design.** Run the `complete-design-in-figma` skill. It designs every other state, flow, step and variant from the spec, using the design system, and does not change `spec.md` or `strings.json`.
+3. **Review.** The designer reviews the finished design in Figma.
+4. **Handoff.** The designer runs the `links-from-figma` skill on the one Figma link. The agent pulls out the link of every frame, with a title, and puts them in the feature's `README.md`. The designer shares the feature with the developers and sets `status` in the same file.
 5. **Implement.** The front end is built from the design and pushed to the repo.
 6. **Update `design.md`.** When a new version of the front end is pushed, run the `update-design-md` skill. It updates `product/design.md` if the UI changes call for it.
 
