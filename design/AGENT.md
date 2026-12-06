@@ -51,7 +51,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Here is the design system or user flow link"
 
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
-2. Next: share the feature's Figma link, or say which job comes next.
+2. Next: say which job comes next.
 
 ### "Complete this design in Figma"
 
@@ -59,7 +59,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 2. Run the skill `complete-figma-from-spec`. It needs a `/design/` link to the designer's section.
 3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
 4. Reply with the issues, one bullet each, as the skill says.
-5. Next: decide each issue, then hand off.
+5. Next: decide each issue and review the design in Figma, then share the Figma link for handoff.
 
 ### "Build the prototype"
 
@@ -88,7 +88,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 4. Reply with each change and the code file it came from, and what you found but did not change. Or say "design.md is still correct".
 5. Next: commit `design.md` together with the front-end push.
 
-### "It shipped" or "hand off"
+### "It shipped"
 
 1. Read the feature `README.md`.
 2. **Ask first:** before you set `status: Shipped` and fill `shipped` in the feature `README.md`.

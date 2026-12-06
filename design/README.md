@@ -45,8 +45,8 @@ Git carries these files to and from GitHub.
 | Skill | Use it when |
 |---|---|
 | `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md`. It also reads the personas, journey map, module feature list and `design.md` |
-| `handoff-figma-to-repo` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
 | `complete-figma-from-spec` | The rest of a journey must be designed in Figma from the spec, starting from the designer's own screens |
+| `handoff-figma-to-repo` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
 | `update-design-md` | A new version of the front end is pushed, and `product/design.md` may need to follow the UI |
 
 ## Working with the AI agent
