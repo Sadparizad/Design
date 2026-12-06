@@ -1,7 +1,6 @@
 ---
 status: Spec
 owner: <Name>
-preview: <Preview link>
 started: <YYYY-MM-DD>
 shipped:
 ---
@@ -21,7 +20,6 @@ shipped:
 One line for each link, in this form.
 
 - Spec: <link>
-- Prototype: <link>
 - Designs: [Figma file](<link>)
 - Flow: [Figjam file](<link>)
 
