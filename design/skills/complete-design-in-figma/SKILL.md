@@ -49,7 +49,9 @@ Load the `figma:figma-use` skill before any `use_figma` call.
 ## Step 4: Name and arrange
 
 - Give every frame in the section a meaningful English name, in this form: `J3-07 App lock - wrong PIN`. This includes the designer's own frames, in the copy.
-- Put similar screens side by side in one row: one row for message and status screens, one for passwords and lock, one for calendars, and so on.
+- Lay out the new frames in the duplicated section by the flow the user goes through, so the order on the canvas follows the journey. Arrange the section's layout on that basis, not by screen type.
+- Place the frames in tidy rows and columns with even spacing between them.
+- Join the frames with black connector lines. The lines show the user's path from one frame to the next.
 - No text labels above screens. The frame name is the only label.
 
 ## Step 5: Annotate
