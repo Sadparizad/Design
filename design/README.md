@@ -20,7 +20,7 @@ Git carries these files to and from GitHub.
 ## How a feature moves
 
 1. **PRD to spec.** Run the `spec-from-prd` skill. It writes the feature's `spec.md`.
-2. **Figma.** Add the Figma links to the "Links" section of the feature's `README.md`.
+2. **Figma.** Add the Figma links to the "Links" section of the feature's `README.md`. Run the `links-from-figma` skill on the handoff link to list every frame with a title.
 3. **Prototype.** Build the prototype and keep the strings in `strings.json`.
 4. **Check.** Run the `design-qa` skill. It compares the prototype with Figma, `product/design.md` and the spec, and reports what does not match.
 5. **Handoff.** Set `status` to `Shipped` and fill in `shipped` in the feature's `README.md`.
@@ -36,7 +36,8 @@ Git carries these files to and from GitHub.
 | Skill | Use it when |
 |---|---|
 | `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md` |
-| `finish-journey-in-figma` | The designer drew a few key screens of a journey in Figma, and every other screen and state must be designed from the spec |
+| `links-from-figma` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
+| `complete-journey-in-figma` | The designer drew a few key screens of a journey in Figma, and every other screen and state must be designed from the spec |
 | `design-qa` | A prototype is ready and must be checked against Figma, `design.md` and the spec |
 
 ## Working with the AI agent

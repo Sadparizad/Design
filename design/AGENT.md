@@ -7,7 +7,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Find the feature. Its folder is `features/<name>/`. If the designer does not say which feature, list the folders in `features/` (not `_template`) and ask.
 2. Read only the files the job lists below. If a file is empty or has only `<placeholders>`, say so, do not guess its content, and carry on with "TBD".
 3. Do the job yourself. Ask first only where the job says **Ask first**.
-4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer.
+4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer. The one exception: when a skill says to update a file (for example `complete-journey-in-figma` updates `spec.md` and `strings.json`), update that file in place.
 5. Do not commit or push unless the designer asks.
 6. End every reply in this form:
    - **Done:** what you did, in one or two lines.
@@ -42,25 +42,27 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Here is the Figma handoff link"
 
 1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
-2. Update: add the link to the "Links" section of `features/<name>/README.md`. It must be a `/design/` link. If it is a FigJam or other link, ask for the right one.
-3. Next: say "finish this journey in Figma", or "build the prototype".
+2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
+3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
+4. Reply with the number of frames, and any frame you could not name.
+5. Next: say "complete this journey in Figma", or "build the prototype".
 
 ### "Here is the design system or user flow link"
 
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
 2. Next: share the feature's Figma link, or say which job comes next.
 
-### "Finish this journey in Figma"
+### "Complete this journey in Figma"
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
-2. Run the skill `finish-journey-in-figma`. It needs a `/design/` link to the designer's section.
+2. Run the skill `complete-journey-in-figma`. It needs a `/design/` link to the designer's section.
 3. Update: the new section in Figma, `spec.md` (Open questions and Decisions), `strings.json`, and the "Links" section in the feature `README.md`.
 4. Next: review the new screens in Figma, then say "run design QA".
 
 ### "Build the prototype"
 
 1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.
-2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask the designer for them.
+2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `links-from-figma` first.
 3. Use texts only from `strings.json`. If you need a new text, add it to `strings.json` and to "Strings used" in `spec.md`.
 4. Use the tokens from `design.md`. If `design.md` is empty, use the values from Figma and say so. Do not invent tokens.
 5. Update: `features/<name>/design/prototype/<variant id>/`, one folder per variant, each a self-contained web page with an `index.html` that works on its own (relative links only).
