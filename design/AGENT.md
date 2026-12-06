@@ -52,6 +52,13 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
 2. Next: say "update design.md" if you want it checked against the new design.
 
+### "Finish this journey in Figma"
+
+1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
+2. Run the skill `finish-journey-in-figma`. It needs a `/design/` link to the designer's section.
+3. Update: the new section in Figma, `spec.md` (Open questions and Decisions), `strings.json`, and the "Links" section in the feature `README.md`.
+4. Next: review the new screens in Figma, then say "run design QA".
+
 ### "Build the prototype"
 
 1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.

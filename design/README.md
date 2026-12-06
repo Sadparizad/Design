@@ -37,6 +37,7 @@ Git carries these files to and from GitHub.
 |---|---|
 | `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md` |
 | `links-from-figma` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
+| `finish-journey-in-figma` | The designer drew a few key screens of a journey in Figma, and every other screen and state must be designed from the spec |
 | `design-qa` | A prototype is ready and must be checked against Figma, `design.md` and the spec |
 | `sync-design-system` | You want to compare the tokens in `design.md` with Storybook |
 | `update-design-md` | `design.md` must be updated after the design language changed |
