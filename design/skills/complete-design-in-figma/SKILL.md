@@ -70,7 +70,6 @@ Use Figma's native annotations, on the frames, not as text layers. Write a mediu
 - [ ] No raw colour, size or font value is left; everything is bound to the design system.
 - [ ] Every frame has a meaningful name.
 - [ ] `spec.md` and `strings.json` are untouched.
-- Before you edit or add anything, check that the designer's frames are still there: the designer may be editing the file at the same time. Ask once if frames you built have vanished. Do not silently rebuild.
 
 ## Step 7: Tell the designer
 
