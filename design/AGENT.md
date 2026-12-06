@@ -32,8 +32,8 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 
 ### "Here is a PRD" or "I want a new feature..."
 
-1. Read `product/product-prd.md`, `product/persona.md`, `features/_template/spec.md`. If the PRD is a link, open it.
-2. Run the skill `spec-from-prd`.
+1. Read the files the skill lists: `product/product-prd.md`, `product/persona.md`, `product/user-journey-map.md`, `product/design.md`, the module feature list (ask once if you do not have it), `features/_template/spec.md`, and the other features' specs. If the PRD is a link, open it.
+2. Run the skill `write-feature-spec`.
 3. Update: `features/<name>/spec.md` and `features/<name>/strings.json`.
 4. Update: the feature `README.md`. Set `status: Spec`, set `started` to today, and set `owner` if you know the name.
 5. **Ask first:** if `features/<name>/` already has a spec with content, write `spec.new.md` instead.
