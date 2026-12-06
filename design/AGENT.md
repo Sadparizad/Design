@@ -7,7 +7,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Find the feature. Its folder is `features/<name>/`. If the designer does not say which feature, list the folders in `features/` (not `_template`) and ask.
 2. Read only the files the job lists below. If a file is empty or has only `<placeholders>`, say so, do not guess its content, and carry on with "TBD".
 3. Do the job yourself. Ask first only where the job says **Ask first**.
-4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer. The one exception: when a skill says to update a file (for example `complete-journey-in-figma` updates `spec.md` and `strings.json`), update that file in place.
+4. Never overwrite a file the designer wrote by hand. Write the new version next to it (`spec.new.md`) and tell the designer. The one exception: when a skill says to update a file (for example `complete-design-in-figma` updates `spec.md` and `strings.json`), update that file in place.
 5. Do not commit or push unless the designer asks.
 6. End every reply in this form:
    - **Done:** what you did, in one or two lines.
@@ -55,7 +55,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Complete this journey in Figma"
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
-2. Run the skill `complete-journey-in-figma`. It needs a `/design/` link to the designer's section.
+2. Run the skill `complete-design-in-figma`. It needs a `/design/` link to the designer's section.
 3. Update: the new section in Figma, `spec.md` (Open questions and Decisions), `strings.json`, and the "Links" section in the feature `README.md`.
 4. Next: review the new screens in Figma, then say "run design QA".
 
