@@ -34,9 +34,8 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 2. Run the skill `spec-from-prd`.
 3. Update: `features/<name>/spec.md` and `features/<name>/strings.json`.
 4. Update: the feature `README.md`. Set `status: Spec`, set `started` to today, and set `owner` if you know the name. Leave `shipped` empty until the feature ships. The folder name is lowercase words joined with hyphens.
-5. **Ask first:** if `features/<name>/` already has a spec with content, write `spec.new.md` instead.
-6. Reply with the number of stories, checks and open questions, and the top two or three open questions.
-7. Next: answer the open questions, then complete the design in Figma.
+5. Reply with the number of stories, checks and open questions, and the top two or three open questions.
+6. Next: answer the open questions, then complete the design in Figma.
 
 ### "Here is the Figma handoff link"
 
