@@ -42,15 +42,13 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Here is the Figma handoff link"
 
 1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
-2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
-3. Update: the "Handoff frames" list in `features/<name>/README.md`.
-4. Reply with the number of frames, and any frame you could not name.
-5. Next: say "build the prototype".
+2. Update: add the link to the "Links" section of `features/<name>/README.md`. It must be a `/design/` link. If it is a FigJam or other link, ask for the right one.
+3. Next: say "finish this journey in Figma", or "build the prototype".
 
 ### "Here is the design system or user flow link"
 
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
-2. Next: say "update design.md" if you want it checked against the new design.
+2. Next: share the feature's Figma link, or say which job comes next.
 
 ### "Finish this journey in Figma"
 
@@ -62,7 +60,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Build the prototype"
 
 1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.
-2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `links-from-figma` first.
+2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask the designer for them.
 3. Use texts only from `strings.json`. If you need a new text, add it to `strings.json` and to "Strings used" in `spec.md`.
 4. Use the tokens from `design.md`. If `design.md` is empty, use the values from Figma and say so. Do not invent tokens.
 5. Update: `features/<name>/design/prototype/<variant id>/`, one folder per variant, each a self-contained web page with an `index.html` that works on its own (relative links only).
@@ -91,14 +89,6 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 1. Read the feature `README.md`.
 2. **Ask first:** before you set `status: Shipped` and fill `shipped` in the feature `README.md`.
 3. Next: push the changes to GitHub.
-
-### "Update design.md"
-
-1. Read `product/design.md` and review the interface of the last task you implemented.
-2. Run `update-design-md`.
-3. Reply with the list of differences. Do not edit `design.md`.
-4. **Ask first:** which side is right, before any edit.
-5. Next: confirm the changes, then I update `design.md`.
 
 ### Anything else
 
