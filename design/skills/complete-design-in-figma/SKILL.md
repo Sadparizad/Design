@@ -60,7 +60,8 @@ Use Figma's native annotations, on the frames, not as text layers. Write a mediu
 - Add an annotation where something is unclear, or where a developer needs to know something: a behaviour, a rule, a state that is not visible, an animation, a gap in the design system.
 - Annotate new pieces you built because nothing fit, and every place you chose something the spec does not decide.
 - Give every annotation the label "Note", in the annotation colour that is closest to the brand colour. Do not use other labels or colours.
-- Keep each one to one or two sentences. Rewrite the designer's old annotations only where they are wrong.
+- Length does not matter. What matters is that the annotation gets its content across, clearly.
+- Rewrite the designer's old annotations in the same tone and structure as your new ones, so all annotations read as one set.
 - Where the spec does not decide something, pick a sensible default, apply it, and state it as a decision in the annotation. Do not leave a question open in the design.
 
 ## Step 6: Check
