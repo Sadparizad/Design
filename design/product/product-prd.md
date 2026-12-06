@@ -37,7 +37,7 @@
 | iOS | |
 | Android | |
 
-Frame sizes in the shell: Mobile 384×760, Desktop 1440×1024.
+Frame sizes: Mobile 384×760, Desktop 1440×1024.
 
 
 ## Links

@@ -43,7 +43,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Here is the Figma handoff link"
 
 1. Read `features/<name>/README.md` and `features/<name>/spec.md`.
-2. Run the skill `links-from-figma`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
+2. Run the skill `handoff-figma-to-repo`. It needs a `/design/` link. If it is a FigJam or other link, ask for the right one.
 3. Update: the "Links" section and the "Handoff frames" list in `features/<name>/README.md`.
 4. Reply with the number of frames, and any frame you could not name.
 5. Next: share the feature with the developers, or say "build the prototype".
@@ -51,42 +51,34 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 ### "Here is the design system or user flow link"
 
 1. Add one line to `product/design-system/figma.md`: `- Title: [Figma file](link)`.
-2. Next: share the feature's Figma link, or say which job comes next.
+2. Next: say which job comes next.
 
 ### "Complete this design in Figma"
 
 1. Read `features/<name>/spec.md`, `strings.json`, and the files the skill lists.
-2. Run the skill `complete-design-in-figma`. It needs a `/design/` link to the designer's section.
+2. Run the skill `complete-figma-from-spec`. It needs a `/design/` link to the designer's section.
 3. Update: the new section in Figma only. Do not change `spec.md` or `strings.json`.
 4. Reply with the issues, one bullet each, as the skill says.
-5. Next: decide each issue, then say "run design QA" or hand off.
+5. Next: decide each issue and review the design in Figma, then share the Figma link for handoff.
 
 ### "Build the prototype"
 
 1. Read in this order: `product/product-prd.md`, `product/design.md`, `spec.md`, `strings.json`, the feature `README.md`.
-2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `links-from-figma` first.
+2. Open every frame link under "Handoff frames" in the feature `README.md`, one by one, in order, and build screen by screen. If there are no frame links, ask for the handoff link and run `handoff-figma-to-repo` first.
 3. Use texts only from `strings.json`. If you need a new text, add it to `strings.json` and to "Strings used" in `spec.md`.
 4. Use the tokens from `design.md`. If `design.md` is empty, use the values from Figma and say so. Do not invent tokens.
 5. Update: `features/<name>/design/prototype/<variant id>/`, one folder per variant, each a self-contained web page with an `index.html` that works on its own (relative links only).
 6. Update: the feature `README.md`. Set `status: In progress`.
 7. **Ask first:** if the prototype folder already has files, before you replace them.
 8. Reply with the screens you built and the frames you did not cover.
-9. Next: say "run design QA".
-
-### "Check the prototype" or "run QA"
-
-1. Read `spec.md`, `product/design.md`, the "Handoff frames" in the feature `README.md` (and open them), and the prototype.
-2. Run the skill `design-qa`.
-3. Reply in chat only, grouped by Figma, `design.md` and spec. Do not change the prototype.
-4. Update: if nothing is wrong, set `status: In review` in the feature `README.md`.
-5. Next: say "fix them", or send it for review.
+9. Next: review the prototype with the designer.
 
 ### "Change a text"
 
 1. Read `strings.json` and `spec.md`.
 2. Update: `strings.json` and "Strings used" in `spec.md`. Keys look like `feature.area.name`.
 3. If a prototype exists, update the text there too.
-4. Next: run QA again if the prototype changed.
+4. Next: review the prototype again if it changed.
 
 ### "I pushed the front end" or "update design.md"
 
@@ -96,7 +88,7 @@ You work with a designer or a product manager. Never invent facts, numbers, name
 4. Reply with each change and the code file it came from, and what you found but did not change. Or say "design.md is still correct".
 5. Next: commit `design.md` together with the front-end push.
 
-### "It shipped" or "hand off"
+### "It shipped"
 
 1. Read the feature `README.md`.
 2. **Ask first:** before you set `status: Shipped` and fill `shipped` in the feature `README.md`.
