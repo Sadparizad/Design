@@ -7,7 +7,7 @@ This folder holds the design work for the product: feature specs, the rules the 
 | File | What it is |
 |---|---|
 | [`AGENT.md`](AGENT.md) | The guide the AI agent starts from, with its rules and jobs |
-| [`product/product-prd.md`](product/product-prd.md) | Product facts: languages, platforms, owners |
+| [`product-prd.md`](product/product-prd.md) | Product facts: languages, platforms, owners |
 | [`product/persona.md`](product/persona.md) | The users |
 | [`product/user-journey.md`](product/user-journey.md) | The user journey map |
 | [`product/design.md`](product/design.md) | Design language and tokens |
