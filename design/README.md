@@ -38,7 +38,7 @@ Optional, before handoff: run the `design-qa` skill to check a prototype against
 
 | Skill | Use it when |
 |---|---|
-| `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md` |
+| `spec-from-prd` | You have a PRD, a link or a few sentences and need a new `spec.md`. It also reads the personas, journey map, module feature list and `design.md` |
 | `links-from-figma` | You have a handoff link in Figma and want every frame listed, with a title, in the feature's `README.md` |
 | `complete-design-in-figma` | The designer drew the key screens of a journey in Figma, and every other screen and state must be designed from the spec |
 | `update-design-md` | A new version of the front end is pushed, and `product/design.md` may need to follow the UI |
